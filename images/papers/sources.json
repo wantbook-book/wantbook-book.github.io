@@ -1,5 +1,18 @@
 [
   {
+    "id": "sdd",
+    "source": "https://tencent-aipd.github.io/llm2jev-sdd#overview",
+    "asset_source": "https://tencent-aipd.github.io/llm2jev-sdd/videos/jev_vs_llm_think_sts_mechanism_no_cot_4k.mp4",
+    "timestamp_seconds": 0,
+    "caption": "The SDD demo compares autoregressive reasoning and single-pass PostOpt JEV decisions in Slay the Spire.",
+    "output": "images/papers/sdd.webp",
+    "extraction": "Opening frame of the project video at native resolution, encoded as WebP at quality 92.",
+    "width": 3840,
+    "height": 2160,
+    "bytes": 529652,
+    "retrieved_on": "2026-12-29"
+  },
+  {
     "id": "ninja",
     "source": "https://arxiv.org/html/2611.10027v1",
     "asset_source": "https://arxiv.org/html/2611.10027v1/framework.png",
@@ -68,7 +81,6 @@
   {
     "id": "mango",
     "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/843.pdf",
-    "publication_source": "https://link.springer.com/chapter/10.1007/978-3-032-37520-9_10",
     "figure": 2,
     "pdf_page": 5,
     "caption": "Figure 2: Overall framework for MANGO. (a) Model architecture with Functionality-Oriented Transformers (FoT). (b) Paint-CoT for image generation.",
